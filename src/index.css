@@ -1,0 +1,19 @@
+@font-face {
+  font-family: SF;
+  src: url(../public/fonts/SFProDisplay-Regular.12c19fb6.woff2) format('woff2');;
+}
+
+body{
+  background-color: #101010;
+  color: #eee;
+  font-family: SF, sans-serif;
+  font-weight: 400;
+  padding-left: clamp(52px, calc(52px + (250 - 52) * ((100vw - 1422px) / (1920 - 1422))), 450px);
+  padding-right: clamp(52px, calc(52px + (250 - 52) * ((100vw - 1422px) / (1920 - 1422))), 450px);
+}
+
+.containerMain {
+  display: flex;
+  align-items: flex-start;     
+  gap: 20px;
+}

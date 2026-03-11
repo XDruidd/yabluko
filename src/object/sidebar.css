@@ -1,0 +1,135 @@
+.sidebar{
+    overflow: hidden;
+    max-width: 240px;
+    width: 100%;
+    margin-right: 30px;
+    margin-top: 48px;
+    scrollbar-width: none;
+}
+li, .title{
+    font-size: 16px;
+}
+.title, .valuePrice{
+    display: flex;
+    justify-content: space-between;
+}
+.title{
+    padding: 6.5px 0px;
+    align-items: center;
+}
+ul , p{
+    color: #959595;
+}
+ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    margin-bottom: 24px;
+}
+li{
+    margin-top: 12px;
+}
+a{
+    text-decoration: none;
+    color: inherit; 
+}
+a:hover {
+    color: #eee;
+    transition: color .2s;
+}
+hr{
+  border: none; 
+  background-color: #2d2d2d;
+  height: 1px;
+  width: 100%;
+}
+.valuePriceAndSlider{
+    height: 70px;
+}
+.sliderPiceValue{
+    display: flex;
+    align-items: center;
+}
+.sliderPiceValue>.circle{
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #2d2d2d;
+    border: 2px solid #eee;
+}
+.line{
+    background: #fff200;
+    width: 100%;
+    height: 5px;
+}
+.sliderPiceValue{
+    padding-bottom: 15px;
+}
+
+li input[type="checkbox"] {
+    margin: 0 10px 0 0;
+    -webkit-appearance: none;
+    appearance: none;
+
+    cursor: pointer;
+    outline: none;
+    display: inline-block;
+    vertical-align: middle;
+    position: relative;
+}
+li input[type="checkbox"].castomChek{
+    width: 20px;
+    height: 20px;
+    
+    border: 2px solid #959595; 
+    border-radius: 4px;
+}
+li input[type="checkbox"].collor{
+    width: 31.6px;
+    height: 31.6px;
+    padding: 2.5px;             
+    background-clip: content-box;
+
+    margin-top: 5px;
+    border: 1px solid #959595; 
+    box-shadow: inset 0 0 2px 0 #959595, 0 0 2px 0 #959595;
+    border-radius: 100%;
+}
+li>label{
+    display: flex;
+    align-items: center;
+    line-height: 24px;
+}
+
+li input[type="checkbox"].castomChek:hover, li>label:hover {
+    border-color: #eee; 
+    color: #eee;
+    transition: color .2s, border-color .2s 
+}
+
+li input[type="checkbox"]:checked {
+    background-color: #FFF200; 
+    border-color: #FFF200;
+}
+/* вимальвує галочку */
+li input[type="checkbox"].castomChek:checked::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 1px;
+    width: 5px;
+    height: 10px;
+    border: solid #2d2d2d;
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg);
+}
+
+li label {
+    cursor: pointer;
+    margin-left: 4px;
+    vertical-align: middle;
+    user-select: none;      
+    -moz-user-select: none;
+    -khtml-user-select: none;
+}
+
